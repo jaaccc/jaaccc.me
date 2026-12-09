@@ -12,7 +12,7 @@ the site uses reusable layouts and templates to organize its content, with a mul
 
 features
 
-- custom design influenced by early-2000s websites
+- custom design influenced by early-2000s websites like deviantart
 - responsive multi-column layout with dedicated navigation and content sections
 - reusable layouts and liquid templates powered by jekyll
 - project portfolio, personal links, and a blog for technical guides
