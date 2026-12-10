@@ -35,17 +35,6 @@ body {
     overflow-x: auto;
 }
 
-@font-face {
-    font-family: "Pixelated MS Sans Serif";
-    src: url("../fonts/ms_sans_serif.woff2") format("woff2");
-}
-
-@font-face {
-    font-family: "Pixelated MS Sans Serif";
-    font-weight: bold;
-    src: url("../fonts/ms_sans_serif_bold.woff2") format("woff2");
-}
-
 .close {
     float: right;
 }
@@ -63,6 +52,17 @@ body {
     margin: 0 auto;
     padding: 10px;
     width: min(800px, 100%);
+}
+
+@font-face {
+    font-family: "Pixelated MS Sans Serif";
+    src: url("../fonts/ms_sans_serif.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "Pixelated MS Sans Serif";
+    font-weight: bold;
+    src: url("../fonts/ms_sans_serif_bold.woff2") format("woff2");
 }
 
 .footer {
@@ -128,8 +128,8 @@ main {
     transition: transform 150ms ease;
 }
 
-.projects-icon:hover .projects-orb,
-.projects-icon:focus-visible .projects-orb {
+.projects-icon:focus-visible .projects-orb,
+.projects-icon:hover .projects-orb {
     animation: orb-breathe 2s ease-in-out infinite;
 }
 
